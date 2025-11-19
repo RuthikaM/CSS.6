@@ -1,0 +1,29 @@
+
+h1{
+    padding-left: 200px;
+    background-color: aqua;
+}
+a{
+text-decoration: none;
+color:black;
+cursor: copy;
+}
+h4{
+    position: relative;
+    left: 200px;
+}
+.image1{
+    position: relative;
+    left: 800px;
+}
+.image{
+    position: relative;
+    right: 100px;
+    top: 200px;
+}
+.image3{
+    width: 200px;
+    height: 200px;
+    margin: 400px;
+    color: aqua;
+}
